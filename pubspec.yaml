@@ -1,0 +1,26 @@
+name: safe_guardian_final
+description: A women safety mobile application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Only provider for state management (simple and works on web)
+  provider: ^6.1.1
+  
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  
+  # For web
+  generate: true
